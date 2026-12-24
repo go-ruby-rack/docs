@@ -82,4 +82,4 @@ params:
     displayPoweredBy: false
   editURL:
     enable: true
-    base: "https://github.com/go-ruby-rack/edit/main/content/en"
+    base: "https://github.com/go-ruby-rack/docs/edit/main/content"
